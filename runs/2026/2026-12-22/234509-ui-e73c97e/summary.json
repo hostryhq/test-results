@@ -1,0 +1,17 @@
+{
+  "run_id": "234509-ui-e73c97e",
+  "suite": "ui",
+  "target": "app-restaurant demo build (VITE_HOSTRY_DEMO=1), second UX fix re-check and code-review UI scenarios",
+  "commit": "e73c97e",
+  "environment": "local",
+  "started_at": "2026-12-22T23:35:00Z",
+  "finished_at": "2026-12-22T23:45:09Z",
+  "passed": 31,
+  "failed": 1,
+  "skipped": 1,
+  "status": "fail",
+  "baseline_compared": false,
+  "regressions": [],
+  "triggered_by": "manual",
+  "report": "runs/2026/2026-12-22/234509-ui-e73c97e/report.md"
+}

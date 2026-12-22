@@ -2,6 +2,8 @@
 
 One line per run, newest first. Append-only: a wrong record is corrected by a new run entry that references it.
 
+- 2026-12-22 234509-ui-e73c97e | ui | app-restaurant demo UX second re-check (manual, browser) | fail | pass 31 fail 1 skip 1 | M4 partly; new R2-1..R2-3 | runs/2026/2026-12-22/234509-ui-e73c97e/report.md
+- 2026-12-22 230657-ui-8c4d539 | ui | app-restaurant demo UX re-check UX-1..35 (manual, browser) | fail | pass 27 fail 8 skip 0 | UX-4, UX-7, UX-10, UX-13 (High) partly | runs/2026/2026-12-22/230657-ui-8c4d539/report.md
 - 2026-11-26 094459-e2e-46f451e | e2e | soak soak seed 1 settle (run 6) (S6 approval window waited; real cmd/hub; hub dev clock) | partial | pass 22 fail 0 skip 1 | R11 soak T1-T13, X1-X3, S1-S7 | runs/2026/2026-11-26/094459-e2e-46f451e/report.md
 - 2026-11-26 094227-e2e-46f451e | e2e | soak soak seed 4 print (run 6) (number_at=print (M5); real cmd/hub; hub dev clock) | partial | pass 21 fail 0 skip 2 | R11 soak T1-T13, X1-X3, S1-S7 | runs/2026/2026-11-26/094227-e2e-46f451e/report.md
 - 2026-11-26 093936-e2e-46f451e | e2e | soak soak seed 3 settle (run 6) (real cmd/hub; hub dev clock) | partial | pass 21 fail 0 skip 2 | R11 soak T1-T13, X1-X3, S1-S7 | runs/2026/2026-11-26/093936-e2e-46f451e/report.md

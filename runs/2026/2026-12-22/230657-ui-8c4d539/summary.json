@@ -1,0 +1,17 @@
+{
+  "run_id": "230657-ui-8c4d539",
+  "suite": "ui",
+  "target": "app-restaurant demo build (VITE_HOSTRY_DEMO=1), UX review findings UX-1..35 re-check",
+  "commit": "8c4d539",
+  "environment": "local",
+  "started_at": "2026-12-22T22:50:00Z",
+  "finished_at": "2026-12-22T23:06:57Z",
+  "passed": 27,
+  "failed": 8,
+  "skipped": 0,
+  "status": "fail",
+  "baseline_compared": false,
+  "regressions": [],
+  "triggered_by": "manual",
+  "report": "runs/2026/2026-12-22/230657-ui-8c4d539/report.md"
+}
